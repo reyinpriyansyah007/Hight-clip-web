@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HIGH CLIP – Auto Video Breakdown System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>HIGH CLIP</h1>
+    <p class="sub">Auto Video Breakdown &amp; Thumbnail 9:16 Generator</p>
+
+    <section class="card">
+      <label>Link YouTube (identitas sumber)</label>
+      <input id="ytUrl" type="url" placeholder="https://www.youtube.com/watch?v=..." />
+
+      <label>Upload Video (opsional, untuk ambil frame cover)</label>
+      <input id="videoFile" type="file" accept="video/*" />
+      <video id="videoPreview" controls playsinline></video>
+
+      <label>Transkrip / SRT Video (wajib untuk analisis akurat tanpa mengarang)</label>
+      <textarea id="transcript" rows="6" placeholder="[00:12] ..."></textarea>
+
+      <label>Gemini API Key (BYOK - disimpan lokal di HP Anda)</label>
+      <input id="apiKey" type="password" placeholder="AIza..." />
+
+      <div class="row">
+        <button id="btnAnalyze" type="button">Analisis 15 Clip</button>
+        <button id="btnDemoThumb" type="button">Generate Cover 9:16</button>
+      </div>
+      <p id="status" class="status"></p>
+    </section>
+
+    <section id="output" class="card"></section>
+    <section id="thumbs" class="grid"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
